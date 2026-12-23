@@ -1,8 +1,38 @@
-<!doctype html><html lang="zh-CN" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>按您的业务选择方案｜凯万物联 · 重庆凯万贸易有限公司</title><meta name="description" content="从一艘船的状态上报，到多艘船的任务编排，让每一方都能跟进自己关心的运输节点。"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css?v=a78492e8"><script src="assets/app.js?v=1a8d07e3" defer></script></head><body>
+<!doctype html><html lang="zh-CN" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>按您的业务选择方案｜凯万物联 · 重庆凯万贸易有限公司</title><meta name="description" content="从一艘船的状态上报，到多艘船的任务编排，让每一方都能跟进自己关心的运输节点。"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css?v=a78492e8"><script src="assets/app.js?v=1a8d07e3" defer></script><style>
+.banner.harbor {
+  display:grid;
+  align-items:center;
+  min-height:27.5vw;
+  background:#092748 url(assets/harbor.webp) 67% 5%/cover no-repeat;
+}
+.banner.harbor:before {
+  background:linear-gradient(90deg,rgba(3,27,58,.94),rgba(4,37,76,.81) 34%,rgba(5,42,80,.60) 47%,rgba(4,49,91,.12) 64%,rgba(4,49,91,.02) 85%);
+}
+.banner.harbor p {width:min(97%,23em);text-wrap:balance}
+@media (min-width:721px) and (max-width:1080px) {
+  .banner.harbor {background-position:55% 24%;padding:56px 0}
+  .banner.harbor p {width:49%}
+  .banner.harbor:before {background:linear-gradient(90deg,#031c3bed,#03274fbc 43%,#04234910 82%)}
+}
+@media (max-width:720px) {
+  .banner.harbor {
+    --photo-height:clamp(165px,42vw,245px);
+    padding:35px 0 calc(var(--photo-height) + 6px);
+    background:#08284d;
+  }
+  .banner.harbor:before {
+    inset:auto 0 0;
+    height:var(--photo-height);
+    background:linear-gradient(#08284d,transparent 38%),url(assets/harbor.webp) 89% 55%/cover no-repeat;
+  }
+  .banner.harbor .over {margin-bottom:14px}
+  .banner.harbor p {margin:12px 0 0;width:100%}
+}
+</style></head><body>
 <header><div class="wrap top"><a class="logo" href="index.html"><img src="assets/brand.webp" alt="凯万物联"></a>
 <nav id="nav" aria-label="主导航"><a href="index.html">首页</a><a href="product.html">产品中心</a><a href="solutions.html" aria-current="page">解决方案</a><a href="data.html">数据智能</a><a href="cases.html">应用场景</a><a href="about.html">关于凯万</a></nav><a class="btn primary" href="contact.html">业务咨询<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><button class="menu" aria-label="导航菜单" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
 <main>
-<section class="banner dock"><div class="wrap"><div class="over">SOLUTIONS</div>
+<section class="banner harbor"><div class="wrap"><div class="over">SOLUTIONS</div>
 <h1>按您的业务选择方案</h1><p>从一艘船的状态上报，到多艘船的任务编排，让每一方都能跟进自己关心的运输节点。</p></div></section>
 <section class="pad "><div class="wrap"><div class="duo "><div><div class="over">01   /   船队企业</div>
 <h2>多艘船同时运营，如何安排下一单？</h2><p>先把船舶的任务状态和可用时间放到同一张排期表上。</p><ol class="points"><li><b>筛选可用船舶</b><p>综合船型、载重、当前位置和卸货时间，判断能否赶上装货窗口。</p></li><li><b>跟进在途变化</b><p>预计到港时间变化后，调度员核实原因，调整后续航次。</p></li></ol><a class="btn link" href="dispatch.html">运输组织调度中心<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><div><button type="button" class="zoom " aria-label="放大查看物联智航辅助调度系统界面示例"><img class="" src="assets/platform.webp" alt="物联智航辅助调度系统界面示例" loading="lazy"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></span></button></div></div></div></section>
