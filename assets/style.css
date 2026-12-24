@@ -69,7 +69,7 @@ h1,h2{letter-spacing:.005em}
 .services,.roles{padding-top:clamp(38px,4vw,64px)}
 .terms{display:flex;gap:0;margin-top:22px;flex-wrap:wrap;color:#03786e;font-size:15px;font-weight:500}
 .terms span+span:before{content:'';display:inline-block;width:1px;height:1em;margin:0 1em;background:#add5d6;vertical-align:-.1em}
-.home-about .photo{object-position:90% 59%}
+.home-about .photo{object-position:71% 68%}
 .photo.dock{object-position:46% center}
 .centers{padding:clamp(45px,4vw,70px) 0}
 .centers h2{font-size:clamp(23px,2.15vw,34px);margin:0}
@@ -80,7 +80,7 @@ h1,h2{letter-spacing:.005em}
 .scenes a:hover,.scenes svg{color:var(--blue)}
 .scenes a:hover,.scenes a:target{border-color:#70b4e4}
 .scenes svg{margin-top:6px}
-aside{background:linear-gradient(95deg,#042952fa,#0657a7da 65%,#037884b8),url(harbor.webp?v=6e1a2510) center 59%/cover}
+aside{background:linear-gradient(95deg,#042952fa,#0657a7da 65%,#037884b8),url(harbor.webp?v=4f6af35d) center 69%/cover}
 aside .wrap{padding:42px 0}
 aside h2{font-size:clamp(22px,2vw,32px)}
 @media(max-width:1180px){
@@ -165,14 +165,14 @@ aside h2{font-size:clamp(22px,2vw,32px)}
   display:grid;
   align-items:center;
   min-height:27.5vw;
-  background:#092748 url(harbor.webp?v=6e1a2510) center 59%/cover no-repeat;
+  background:#092748 url(harbor.webp?v=4f6af35d) center 80%/cover no-repeat;
 }
 .banner.harbor:before {
-  background:linear-gradient(90deg,rgba(3,27,58,.94),rgba(4,37,76,.81) 34%,rgba(5,42,80,.60) 47%,rgba(4,49,91,.12) 64%,rgba(4,49,91,.02) 85%);
+  background:linear-gradient(90deg,rgba(3,27,58,.94),rgba(4,37,76,.81) 34%,rgba(5,42,80,.58) 44%,rgba(4,49,91,.08) 59%,transparent 73%);
 }
 .banner.harbor p {width:min(97%,23em);text-wrap:balance}
 @media (min-width:721px) and (max-width:1080px) {
-  .banner.harbor {background-position:70% 59%;padding:56px 0}
+  .banner.harbor {background-position:70% 76%;padding:56px 0}
   .banner.harbor p {width:49%}
   .banner.harbor:before {background:linear-gradient(90deg,#031c3bed,#03274fbc 43%,#04234910 82%)}
 }
@@ -185,7 +185,7 @@ aside h2{font-size:clamp(22px,2vw,32px)}
   .banner.harbor:before {
     inset:auto 0 0;
     height:var(--photo-height);
-    background:linear-gradient(#08284d,transparent 38%),url(harbor.webp?v=6e1a2510) 75% 59%/cover no-repeat;
+    background:linear-gradient(#08284d,transparent 38%),url(harbor.webp?v=4f6af35d) 75% 73%/cover no-repeat;
   }
   .banner.harbor .over {margin-bottom:14px}
   .banner.harbor p {margin:12px 0 0;width:100%}
